@@ -2,20 +2,26 @@
 
 David Park · The Frontier Project · 13 December 2026
 
-Can 30 unit squares fit in a square with side length less than six? Each square may rotate independently, and edges may touch. A grid fits at six. Our latest proposal would rule out every side length through 5.8952. The [case register](https://squaremath.org/cases/30.html) tracks the independently verified bounds.
+Can 30 unit squares fit in a square with side length less than six? Each square may rotate independently, and edges may touch. A grid fits at six. **The Squares Project confirmed that the side length must exceed 5.8952.** The exact minimum remains open.
+
+[Confirmed result T-394](https://squaremath.org/cases/30.html) · [Independent review](https://github.com/jlevy/squares/blob/2fd815a43c14283e21611a7ca05f268ae6b578a8/docs/project/reviews/review-2026-12-13-park-1226-n30-lower.md) · [Confirmation on issue 1226](https://github.com/jlevy/squares/issues/1226#issuecomment-7682247224)
+
+Revision 2 raises the verified lower bound from 5.89339001 to 7369/1250 = 5.8952, building on Hiroaki Hosono and Joost de Winter. The Squares Project confirmed both submissions on 13 December 2026. Its independent checker verified all 4,473 angle intervals in Revision 2. The archives retain their original pre-review wording and checksums.
 
 [Project home](https://github.com/davidpark7500-code/the-frontier-project) · [Checksums](SHA256SUMS)
 
-Materials for [Squares Project issue 1226](https://github.com/jlevy/squares/issues/1226), in response to the [request to pin both files](https://github.com/jlevy/squares/issues/1226#issuecomment-7666575484). Review reference think-kk7y.
+David Park initiated and directed this investigation. ChatGPT developed methods, mathematical arguments, verification programs and drafts. See the included attribution and licensing notices for prior work.
 
-Both unrestricted lower bounds are proposals for independent mathematical and computational review. The optimum remains open. David Park initiated and directed this investigation. ChatGPT developed methods, mathematical arguments, verification programs and drafts. See the included attribution and licensing notices for prior work.
-
-| Archive | Proposed strict lower bound | SHA-256 |
+| Archive | Verified strict lower bound | SHA-256 |
 |---|---:|---|
 | Thirty-Squares-Public.zip | 5.8945 | fd80ed4ba1dc24e2024cdb5dc07bf12cc14a929d41e58da1ab8584511ecb8d7b |
 | Frontier-30-58952.zip | 7369/1250 = 5.8952 | 7864ad7a0a9b37a3ed670387b8bed65f879f3082610e670c2f1d9edbbdac6f38 |
 
-Use the full commit ID of this directory for a reproducible checkout. Compare the two archive hashes before extraction. The first matches the hash supplied in the original issue. Revision 2 uses a different certificate. These are the saved source files. A separate comparison against the GitHub user-attachment downloads has not been possible here.
+[Original files at commit 52a0b8d](https://github.com/davidpark7500-code/frontier-square-packing/tree/52a0b8df4945cc674db7264ab1a7dd12ae225230). Both archive hashes match the independent review.
+
+## License
+
+David Park licenses his original contributions in both `Thirty-Squares-Public.zip` and `Frontier-30-58952.zip` under the [MIT License](LICENSE). This includes his original code, documentation and certificate files in those archives, to the extent he holds rights in them. Third-party materials retain their original licenses and attribution notices. The reviewed ZIP files are unchanged.
 
 ## Review and replay
 
