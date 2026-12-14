@@ -1,5 +1,7 @@
 # Thirty unit squares in a square
 
+[The Frontier Project](https://thefrontierproject.org/) · [How the proof works](https://thefrontierproject.org/square-packing/) · [Try the grid](https://thefrontierproject.org/#research)
+
 David Park · The Frontier Project · 13 December 2026
 
 Can 30 unit squares fit in a square with side length less than six? Each square may rotate independently, and edges may touch. A grid fits at six. **The Squares Project confirmed that the side length must exceed 5.8952.** The exact minimum remains open.
