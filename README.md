@@ -2,7 +2,7 @@
 
 [The Frontier Project](https://thefrontierproject.org/) · [How the proof works](https://thefrontierproject.org/square-packing/) · [Try the grid](https://thefrontierproject.org/#research)
 
-David Park · The Frontier Project · 13 December 2026
+David William Park · The Frontier Project · 13 December 2026
 
 Can 30 unit squares fit in a square with side length less than six? Each square may rotate independently, and edges may touch. A grid fits at six. **The Squares Project confirmed that the side length must exceed 5.8952.** The exact minimum remains open.
 
@@ -12,7 +12,7 @@ Revision 2 raises the verified lower bound from 5.89339001 to 7369/1250 = 5.8952
 
 [Project home](https://github.com/davidpark7500-code/the-frontier-project) · [Checksums](SHA256SUMS)
 
-David Park initiated and directed this investigation. ChatGPT developed methods, mathematical arguments, verification programs and drafts. See the included attribution and licensing notices for prior work.
+David William Park initiated and directed this investigation. ChatGPT developed methods, mathematical arguments, verification programs and drafts. See the included attribution and licensing notices for prior work.
 
 | Archive | Verified strict lower bound | SHA-256 |
 |---|---:|---|
@@ -23,7 +23,7 @@ David Park initiated and directed this investigation. ChatGPT developed methods,
 
 ## License
 
-David Park licenses his original contributions in both `Thirty-Squares-Public.zip` and `Frontier-30-58952.zip` under the [MIT License](LICENSE). This includes his original code, documentation and certificate files in those archives, to the extent he holds rights in them. Third-party materials retain their original licenses and attribution notices. The reviewed ZIP files are unchanged.
+David William Park licenses his original contributions in both `Thirty-Squares-Public.zip` and `Frontier-30-58952.zip` under the [MIT License](LICENSE). This includes his original code, documentation and certificate files in those archives, to the extent he holds rights in them. Third-party materials retain their original licenses and attribution notices. The reviewed ZIP files are unchanged.
 
 ## Review and replay
 
